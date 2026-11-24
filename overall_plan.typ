@@ -208,26 +208,6 @@ Andrei will do dinner and agenda.
               [#c],       [#c],             [#c],             [#c],     [skip], [skip], [#c]
 )
 
-= Esther Takeuchi
-#table(columns: (auto, auto, auto, auto, auto, auto, auto),
-      stroke: (x, y) => {
-      if y == 0 {(top: 0.08em, bottom: 0.05em)}
-      else if y > 1 { (top: 0em, bottom: 0.08em) }
-    },
-  table.header[Site Access][Abstract emailed][Events bnl.gov][Poster][Dinner][Agenda][Coffee/Cookies],
-              [],       [],             [],             [],     [skip], [skip], []
-)
-
-=  
-#table(columns: (auto, auto, auto, auto, auto, auto, auto),
-      stroke: (x, y) => {
-      if y == 0 {(top: 0.08em, bottom: 0.05em)}
-      else if y > 1 { (top: 0em, bottom: 0.08em) }
-    },
-  table.header[Site Access][Abstract emailed][Events bnl.gov][Poster][Dinner][Agenda][Coffee/Cookies],
-              [],       [],             [],             [],     [], [], []
-)
-
 = Alexander Gaeta
 #table(columns: (auto, auto, auto, auto, auto, auto, auto),
       stroke: (x, y) => {
@@ -235,7 +215,7 @@ Andrei will do dinner and agenda.
       else if y > 1 { (top: 0em, bottom: 0.08em) }
     },
   table.header[Site Access][Abstract emailed][Events bnl.gov][Poster][Dinner][Agenda][Coffee/Cookies],
-              [],       [],             [],             [],     [], [], []
+              [LH will do],       [LH will do],             [Fernanod will do],             [#c],     [Liu, Glerean, Misewich invited, not booked], [to do], [LH will do]
 )
 
 = Junko Yano 
