@@ -31,6 +31,7 @@ Upon arrival the speaker will need to check in at the Science and User Support C
   table.header(
     [*Time*], [*Location*], [*People*], [*Email* (in case of problems)]),
 
+[9:30 am - 10:00], [Building 101], [staff at counter], [#email("mdean@bnl.gov")],
 [10:00 am - 11:00 am], [Office 211, Bldg. 734], [Mark Dean], [#email("mdean@bnl.gov")], 
 [11:00 am - 12:00 pm], [Lobby of Bldg. 744], [Justin Goodrich and Nicholas Russo], [#email("jgoodrich@bnl.gov")], 
 
